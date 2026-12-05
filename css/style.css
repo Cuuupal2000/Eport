@@ -292,3 +292,22 @@ button:focus-visible,a:focus-visible,.proj:focus-visible{outline:2px solid var(-
 @media (hover: none) {
   .proj:hover, .cert:hover, .chips span:hover { transform: none; box-shadow: none; }
 }
+@media (max-width: 600px) {
+  .links > a, .links > .item {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    justify-content: initial;
+    align-items: center;
+    column-gap: 14px;
+    row-gap: 3px;
+  }
+  .links > a > .ico, .links > .item > .ico { grid-column: 1; grid-row: 1 / 3; }
+  .links > a > span, .links > .item > span {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+}
